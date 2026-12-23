@@ -6,6 +6,3 @@ User analytics service is a analytics service for recording user events, actions
 * [How to setup locally](./docs/setup.md)
 * [Telemetry](./docs/telemetry/)
 * [Docker](./docs/docker.md)
-
-
-
